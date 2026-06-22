@@ -1,0 +1,1 @@
+ALTER TABLE "users" DROP COLUMN "mother_name";
